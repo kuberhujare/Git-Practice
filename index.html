@@ -3,13 +3,46 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="A simple page about learning, building, and sharing ideas.">
   <title>My Website</title>
   <link rel="stylesheet" href="style.css">
 </head>
 <body>
-  <main>
-    <h1>Welcome</h1>
-    <p>Your page is ready to build.</p>
+  <header>
+    <nav aria-label="Main navigation">
+      <a href="#home">Home</a>
+      <a href="#about">About</a>
+      <a href="#contact">Contact</a>
+    </nav>
+  </header>
+
+  <main id="home">
+    <section aria-labelledby="welcome-heading">
+      <h1 id="welcome-heading">Welcome to My Website</h1>
+      <p>A small corner of the web for sharing ideas, learning new things, and creating something useful.</p>
+      <a href="#about">Explore the page</a>
+    </section>
+
+    <section id="about" aria-labelledby="about-heading">
+      <h2 id="about-heading">About this page</h2>
+      <p>This is a starter website. Replace this text with a little introduction about yourself, your project, or your business.</p>
+      <h3>What you can do here</h3>
+      <ul>
+        <li>Share information about a project</li>
+        <li>Showcase your work and ideas</li>
+        <li>Help visitors get in touch</li>
+      </ul>
+    </section>
+
+    <section id="contact" aria-labelledby="contact-heading">
+      <h2 id="contact-heading">Get in touch</h2>
+      <p>Have a question or an idea to share?</p>
+      <a href="mailto:hello@example.com">Email me</a>
+    </section>
   </main>
+
+  <footer>
+    <p>&copy; 2026 My Website</p>
+  </footer>
 </body>
 </html>
